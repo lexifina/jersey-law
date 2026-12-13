@@ -7,6 +7,7 @@
 | Jersey Law, Jersey Legal Information Board | <https://www.jerseylaw.je/laws/current> | Open States Assembly Licence (OSAL-J) v.1 | The current official consolidation of each Law, R&O and Order in Council, the point-in-time versions its timeline lists, each version's "Showing the law from" day and its Table of Legislation History |
 | Jersey Law, Laws as Enacted | <https://www.jerseylaw.je/laws/enacted> | OSAL-J v.1 | Each Law as enacted |
 | Wayback Machine CDX listing (archive.org) | <https://web.archive.org/cdx/search/cdx?url=jerseylaw.je/laws/current/&matchType=prefix> | listing only | The list of page addresses to start from; no page text is taken from it |
+| Hugging Face dataset endomorphosis/ipfs_jersey_laws (third party, retrieved 2026-11-04) | <https://huggingface.co/datasets/endomorphosis/ipfs_jersey_laws> | secondary copy of OSAL-J texts | The text layer of jerseylaw.je's official consolidated PDFs (`/laws/current/PDFs/`) for ten Laws not otherwise held, each dated on its "Showing the law from" day; `Source-status:` trailer on each commit |
 
 Versions of 11 Laws from 2020-11-25 to 2026-10-02 came from earlier copies of the same current-law pages (Common
 Crawl), built by the earlier pipeline (`tools/`).
