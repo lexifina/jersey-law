@@ -14,8 +14,7 @@ Crawl), built by the earlier pipeline (`tools/`).
 
 ## Method
 
-- For each Law it also reads the as-enacted page its Table of Legislation History links. Search pages are not scraped.
-  `/laws/revised/` and judgments are outside the OSAL-J licence and are not read.
+- Search pages are not scraped. `/laws/revised/` and judgments are outside the OSAL-J licence and are not read.
 - The publisher asks bulk users to request its REST API.
 
 ## Counts
